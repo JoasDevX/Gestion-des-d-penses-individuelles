@@ -1,1 +1,1 @@
-# Gestion-des-d-penses-individuelles
+# Gestion-des-dépenses-individuelles
