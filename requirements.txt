@@ -1,0 +1,34 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# Base de données
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Authentification
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
+
+# Templates HTML
+jinja2
+
+# Export / Import
+pandas
+openpyxl
+python-multipart
+reportlab  # pour PDF
+xlrd       # lecture Excel (si besoin)
+
+# Graphiques (optionnel côté backend)
+matplotlib
+
+# Tests
+pytest
+httpx
+
+# Autres outils utiles
+pydantic

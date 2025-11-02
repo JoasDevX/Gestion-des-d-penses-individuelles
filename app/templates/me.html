@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Profil</title>
+    <link rel="stylesheet" href="/static/css/theme.css"></head>
+<body>
+    <div class="container">
+        <h1>👤 Mon Profil</h1>
+        <div class="profile-card">
+            <img src="{{ user.photo_url or '/static/img/default.png' }}" alt="Photo de profil">
+            <div class="info">
+                <p><strong>Nom :</strong> {{ user.name }}</p>
+                <p><strong>Email :</strong> {{ user.email }}</p>
+                <p><strongDevise :</strong> {{ user.currency }}</p>
+                <p><strong>Rôle :</strong> {{ user.role }}</p>
+                <p><strong>État :</strong> {{ user.state }}</p>
+                <p><strong>Créé le :</strong> {{ user.created_at.strftime('%d/%m/%Y') }}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

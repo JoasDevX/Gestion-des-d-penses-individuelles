@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard – ExpenseTrack</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/theme.css">
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+    <div class="drawer">
+        <input type="checkbox" id="drawer-toggle">
+        <label for="drawer-toggle" class="drawer-icon">☰</label>
+        <nav class="drawer-menu">
+            <h2>👤 Joas</h2>
+            <ul>
+                <li><a href="#">🏠 Accueil</a></li>
+                <li><a href="#">💸 Mes dépenses</a></li>
+                <li><a href="#">📊 Statistiques</a></li>
+                <li><a href="#">⚙️ Paramètres</a></li>
+                <li><a href="/auth/logout">🚪 Déconnexion</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-content">
+            <h1>Bienvenue Joas 👋</h1>
+            <section class="summary">
+                <div class="card">
+                    <h3>Dépenses ce mois</h3>
+                    <p>32 500 FCFA</p>
+                </div>
+                <div class="card">
+                    <h3>Budget restant</h3>
+                    <p>17 500 FCFA</p>
+                </div>
+                <div class="card">
+                    <h3>Catégorie dominante</h3>
+                    <p>Alimentation – 42%</p>
+                </div>
+            </section>
+
+            <section class="history">
+                <h2>🧾 Dernières dépenses</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Catégorie</th>
+                            <th>Montant</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>02/11/2025</td>
+                            <td>Transport</td>
+                            <td>2 500 FCFA</td>
+                            <td>Taxi vers bureau</td>
+                        </tr>
+                        <tr>
+                            <td>01/11/2025</td>
+                            <td>Courses</td>
+                            <td>8 000 FCFA</td>
+                            <td>Supermarché</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
